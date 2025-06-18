@@ -38,18 +38,22 @@ public final class ActivityMainBinding implements ViewBinding {
   public final AutoCompleteTextView spinnerToUnit;
 
   @NonNull
+  public final TextView tvConversionFormula;
+
+  @NonNull
   public final TextView tvResult;
 
   private ActivityMainBinding(@NonNull ScrollView rootView, @NonNull MaterialButton btnClear,
       @NonNull MaterialButton btnConvert, @NonNull TextInputEditText etInputValue,
       @NonNull AutoCompleteTextView spinnerFromUnit, @NonNull AutoCompleteTextView spinnerToUnit,
-      @NonNull TextView tvResult) {
+      @NonNull TextView tvConversionFormula, @NonNull TextView tvResult) {
     this.rootView = rootView;
     this.btnClear = btnClear;
     this.btnConvert = btnConvert;
     this.etInputValue = etInputValue;
     this.spinnerFromUnit = spinnerFromUnit;
     this.spinnerToUnit = spinnerToUnit;
+    this.tvConversionFormula = tvConversionFormula;
     this.tvResult = tvResult;
   }
 
@@ -110,6 +114,12 @@ public final class ActivityMainBinding implements ViewBinding {
         break missingId;
       }
 
+      id = R.id.tvConversionFormula;
+      TextView tvConversionFormula = ViewBindings.findChildViewById(rootView, id);
+      if (tvConversionFormula == null) {
+        break missingId;
+      }
+
       id = R.id.tvResult;
       TextView tvResult = ViewBindings.findChildViewById(rootView, id);
       if (tvResult == null) {
@@ -117,7 +127,7 @@ public final class ActivityMainBinding implements ViewBinding {
       }
 
       return new ActivityMainBinding((ScrollView) rootView, btnClear, btnConvert, etInputValue,
-          spinnerFromUnit, spinnerToUnit, tvResult);
+          spinnerFromUnit, spinnerToUnit, tvConversionFormula, tvResult);
     }
     String missingId = rootView.getResources().getResourceName(id);
     throw new NullPointerException("Missing required view with ID: ".concat(missingId));

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.lengthunitconverter.LengthConverterTest" tests="10" skipped="0" failures="0" errors="0" timestamp="2025-06-18T08:59:12" hostname="m.local" time="0.003">
+  <properties/>
+  <testcase name="testParseInput" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testMeterToCentimeter" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testValidInput" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testInchToFoot" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testSameUnitConversion" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testMeterToKilometer" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testKilometerToMeter" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testInvalidInput" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testNegativeValueConversion" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.0"/>
+  <testcase name="testMileToKilometer" classname="com.example.lengthunitconverter.LengthConverterTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

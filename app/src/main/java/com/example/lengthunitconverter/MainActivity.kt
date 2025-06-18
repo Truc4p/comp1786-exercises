@@ -17,6 +17,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var btnConvert: MaterialButton
     private lateinit var btnClear: MaterialButton
     private lateinit var tvResult: TextView
+    private lateinit var tvConversionFormula: TextView
     
     private val lengthConverter = LengthConverter()
     
@@ -36,6 +37,7 @@ class MainActivity : AppCompatActivity() {
         btnConvert = findViewById(R.id.btnConvert)
         btnClear = findViewById(R.id.btnClear)
         tvResult = findViewById(R.id.tvResult)
+        tvConversionFormula = findViewById(R.id.tvConversionFormula)
     }
     
     private fun setupDropdowns() {
@@ -95,11 +97,17 @@ class MainActivity : AppCompatActivity() {
         
         try {
             val inputValue = lengthConverter.parseInput(inputText)
-            val result = lengthConverter.convert(inputValue, fromUnit, toUnit)
+            val resultString = lengthConverter.convert(inputValue, fromUnit, toUnit)
+            val resultValue = resultString.toDouble()
             
             // Display result with unit information
-            val resultText = "$result ${toUnit.displayName}"
+            val resultText = "$resultString ${toUnit.displayName}"
             tvResult.text = resultText
+            
+            // Display conversion formula
+            val formulaText = generateConversionFormula(inputValue, fromUnit, resultValue, toUnit)
+            tvConversionFormula.text = formulaText
+            tvConversionFormula.visibility = TextView.VISIBLE
             
         } catch (e: Exception) {
             showToast(getString(R.string.invalid_input))
@@ -109,7 +117,26 @@ class MainActivity : AppCompatActivity() {
     private fun clearAll() {
         etInputValue.setText("")
         tvResult.text = "0.0"
+        tvConversionFormula.text = ""
+        tvConversionFormula.visibility = TextView.GONE
         etInputValue.requestFocus()
+    }
+    
+    private fun generateConversionFormula(inputValue: Double, fromUnit: LengthUnit, result: Double, toUnit: LengthUnit): String {
+        // Format numbers to remove unnecessary decimal places
+        val formattedInput = if (inputValue % 1.0 == 0.0) {
+            inputValue.toInt().toString()
+        } else {
+            String.format("%.2f", inputValue).trimEnd('0').trimEnd('.')
+        }
+        
+        val formattedResult = if (result % 1.0 == 0.0) {
+            result.toInt().toString()
+        } else {
+            String.format("%.4f", result).trimEnd('0').trimEnd('.')
+        }
+        
+        return "$formattedInput ${fromUnit.symbol} = $formattedResult ${toUnit.symbol}"
     }
     
     private fun showToast(message: String) {

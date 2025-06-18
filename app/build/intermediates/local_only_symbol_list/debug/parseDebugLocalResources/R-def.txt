@@ -24,6 +24,7 @@ id btnConvert
 id etInputValue
 id spinnerFromUnit
 id spinnerToUnit
+id tvConversionFormula
 id tvResult
 layout activity_main
 mipmap ic_launcher
