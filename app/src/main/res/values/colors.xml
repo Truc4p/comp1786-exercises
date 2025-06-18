@@ -28,4 +28,7 @@
     
     <!-- Input field colors -->
     <color name="input_background">#FFFBFBFB</color>
+    
+    <!-- Result display background -->
+    <color name="result_background">#FFFFFFFF</color>
 </resources> 

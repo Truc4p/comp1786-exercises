@@ -49,134 +49,133 @@
 34-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:24:9-54
 35        android:supportsRtl="true"
 35-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:25:9-35
-36        android:testOnly="true"
-37        android:theme="@style/Theme.LengthUnitConverter" >
-37-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:26:9-57
-38
-39        <!-- tools:targetApi should ideally match your compileSdk or targetSdk -->
-40        <!-- Update Theme.LengthUnitConverter if your theme has a different name -->
+36        android:theme="@style/Theme.LengthUnitConverter" >
+36-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:26:9-57
+37
+38        <!-- tools:targetApi should ideally match your compileSdk or targetSdk -->
+39        <!-- Update Theme.LengthUnitConverter if your theme has a different name -->
+40
 41
-42
-43        <!-- Main Launcher Activity -->
-44        <!-- This activity is the entry point of your application -->
-45        <activity
-45-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:33:9-41:20
-46            android:name="com.example.lengthunitconverter.MainActivity"
-46-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:34:13-41
-47            android:exported="true"
-47-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:35:13-36
-48            android:theme="@style/Theme.LengthUnitConverter" >
-48-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:36:13-61
-49            <intent-filter>
-49-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:37:13-40:29
-50                <action android:name="android.intent.action.MAIN" />
-50-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:38:17-69
-50-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:38:25-66
-51
-52                <category android:name="android.intent.category.LAUNCHER" />
-52-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:39:17-77
-52-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:39:27-74
-53            </intent-filter>
-54        </activity>
-55
-56        <!-- Other Activities -->
-57        <!-- Declare any other activities your app uses -->
-58        <!-- Add additional activities here when needed -->
+42        <!-- Main Launcher Activity -->
+43        <!-- This activity is the entry point of your application -->
+44        <activity
+44-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:33:9-41:20
+45            android:name="com.example.lengthunitconverter.MainActivity"
+45-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:34:13-41
+46            android:exported="true"
+46-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:35:13-36
+47            android:theme="@style/Theme.LengthUnitConverter" >
+47-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:36:13-61
+48            <intent-filter>
+48-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:37:13-40:29
+49                <action android:name="android.intent.action.MAIN" />
+49-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:38:17-69
+49-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:38:25-66
+50
+51                <category android:name="android.intent.category.LAUNCHER" />
+51-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:39:17-77
+51-->/Users/phamthanhtruc/Downloads/uni/c1786/logbook/length-unit-converter/app/src/main/AndroidManifest.xml:39:27-74
+52            </intent-filter>
+53        </activity>
+54
+55        <!-- Other Activities -->
+56        <!-- Declare any other activities your app uses -->
+57        <!-- Add additional activities here when needed -->
+58
 59
-60
-61        <!-- Services (if any) -->
-62        <!-- <service android:name=".MyService" android:exported="false" /> -->
+60        <!-- Services (if any) -->
+61        <!-- <service android:name=".MyService" android:exported="false" /> -->
+62
 63
-64
-65        <!-- Broadcast Receivers (if any) -->
-66        <!-- <receiver android:name=".MyReceiver" android:exported="true"> -->
-67        <!-- <intent-filter> -->
-68        <!-- <action android:name="android.intent.action.BOOT_COMPLETED" /> -->
-69        <!-- </intent-filter> -->
-70        <!-- </receiver> -->
+64        <!-- Broadcast Receivers (if any) -->
+65        <!-- <receiver android:name=".MyReceiver" android:exported="true"> -->
+66        <!-- <intent-filter> -->
+67        <!-- <action android:name="android.intent.action.BOOT_COMPLETED" /> -->
+68        <!-- </intent-filter> -->
+69        <!-- </receiver> -->
+70
 71
-72
-73        <!-- Content Providers (if any) -->
-74        <!-- <provider -->
-75        <!-- android:name=".MyContentProvider" -->
-76        <!-- android:authorities="com.example.myapp.provider" /> -->
+72        <!-- Content Providers (if any) -->
+73        <!-- <provider -->
+74        <!-- android:name=".MyContentProvider" -->
+75        <!-- android:authorities="com.example.myapp.provider" /> -->
+76
 77
-78
-79        <!-- For Firebase or other services that require metadata -->
-80        <!--
-81        <meta-data
-82            android:name="com.google.firebase.messaging.default_notification_icon"
-83            android:resource="@drawable/ic_notification" />
-84        <meta-data
-85            android:name="com.google.firebase.messaging.default_notification_color"
-86            android:resource="@color/colorAccent" />
-87        -->
-88
-89        <provider
-89-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
-90            android:name="androidx.startup.InitializationProvider"
-90-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
-91            android:authorities="com.example.lengthunitconverter.androidx-startup"
-91-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
-92            android:exported="false" >
-92-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
-93            <meta-data
-93-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
-94                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-94-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
-95                android:value="androidx.startup" />
-95-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
-96            <meta-data
-96-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/ad81dbae615cb09b63d1e3e22f7ff888/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
-97                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-97-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/ad81dbae615cb09b63d1e3e22f7ff888/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
-98                android:value="androidx.startup" />
-98-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/ad81dbae615cb09b63d1e3e22f7ff888/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
-99            <meta-data
-99-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
-100                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-100-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
-101                android:value="androidx.startup" />
-101-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
-102        </provider>
-103
-104        <receiver
-104-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
-105            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
-106            android:directBootAware="false"
-106-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
-107            android:enabled="true"
-107-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
-108            android:exported="true"
-108-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
-109            android:permission="android.permission.DUMP" >
-109-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
-110            <intent-filter>
-110-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
-111                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-111-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
-111-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
-112            </intent-filter>
-113            <intent-filter>
-113-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
-114                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-114-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
-114-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
-115            </intent-filter>
-116            <intent-filter>
-116-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
-117                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-117-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
-117-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
-118            </intent-filter>
-119            <intent-filter>
-119-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
-120                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-120-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
-120-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
-121            </intent-filter>
-122        </receiver>
-123    </application>
-124
-125</manifest>
+78        <!-- For Firebase or other services that require metadata -->
+79        <!--
+80        <meta-data
+81            android:name="com.google.firebase.messaging.default_notification_icon"
+82            android:resource="@drawable/ic_notification" />
+83        <meta-data
+84            android:name="com.google.firebase.messaging.default_notification_color"
+85            android:resource="@color/colorAccent" />
+86        -->
+87
+88        <provider
+88-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+89            android:name="androidx.startup.InitializationProvider"
+89-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+90            android:authorities="com.example.lengthunitconverter.androidx-startup"
+90-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+91            android:exported="false" >
+91-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+92            <meta-data
+92-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+93-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+94                android:value="androidx.startup" />
+94-->[androidx.emoji2:emoji2:1.2.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/cdf89453296179fccf242ec57aa037b9/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/ad81dbae615cb09b63d1e3e22f7ff888/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+96-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/ad81dbae615cb09b63d1e3e22f7ff888/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+97                android:value="androidx.startup" />
+97-->[androidx.lifecycle:lifecycle-process:2.7.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/ad81dbae615cb09b63d1e3e22f7ff888/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+98            <meta-data
+98-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+99-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+100                android:value="androidx.startup" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+101        </provider>
+102
+103        <receiver
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+104            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+105            android:directBootAware="false"
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+106            android:enabled="true"
+106-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+107            android:exported="true"
+107-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+108            android:permission="android.permission.DUMP" >
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+110                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+113                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+116                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+116-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+119                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+119-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/phamthanhtruc/.gradle/caches/8.11.1/transforms/b490af5816a37e74efdc21423fbca8f2/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+120            </intent-filter>
+121        </receiver>
+122    </application>
+123
+124</manifest>

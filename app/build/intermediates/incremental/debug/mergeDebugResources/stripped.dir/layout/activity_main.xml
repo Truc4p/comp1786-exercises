@@ -212,7 +212,7 @@
                     android:textStyle="bold"
                     android:textColor="@color/primary"
                     android:gravity="center"
-                    android:background="@color/white"
+                    android:background="@color/result_background"
                     android:padding="16dp"
                     android:layout_marginTop="8dp" />
 

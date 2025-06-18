@@ -14,6 +14,7 @@ color on_secondary
 color on_surface
 color primary
 color primary_variant
+color result_background
 color secondary
 color secondary_variant
 color surface

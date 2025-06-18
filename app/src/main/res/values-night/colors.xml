@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors for Dark Mode -->
+    <color name="primary">#FF8BC34A</color>
+    <color name="primary_variant">#FF689F38</color>
+    <color name="secondary">#FF4DD0E1</color>
+    <color name="secondary_variant">#FF26C6DA</color>
+    
+    <!-- Dark Surface Colors -->
+    <color name="background">#FF121212</color>
+    <color name="surface">#FF1E1E1E</color>
+    <color name="error">#FFCF6679</color>
+    
+    <!-- Dark Text Colors -->
+    <color name="on_primary">#FF000000</color>
+    <color name="on_secondary">#FF000000</color>
+    <color name="on_background">#FFFFFFFF</color>
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="on_error">#FF000000</color>
+    
+    <!-- Custom Dark Colors -->
+    <color name="light_gray">#FF2D2D2D</color>
+    <color name="medium_gray">#FF3A3A3A</color>
+    <color name="dark_gray">#FFBDBDBD</color>
+    
+    <!-- Input field colors for dark mode -->
+    <color name="input_background">#FF2D2D2D</color>
+    
+    <!-- Result display background for dark mode -->
+    <color name="result_background">#FF1E1E1E</color>
+</resources> 
