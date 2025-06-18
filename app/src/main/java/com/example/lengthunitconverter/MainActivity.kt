@@ -98,14 +98,13 @@ class MainActivity : AppCompatActivity() {
         try {
             val inputValue = lengthConverter.parseInput(inputText)
             val resultString = lengthConverter.convert(inputValue, fromUnit, toUnit)
-            val resultValue = resultString.toDouble()
             
             // Display result with unit information
             val resultText = "$resultString ${toUnit.displayName}"
             tvResult.text = resultText
             
             // Display conversion formula
-            val formulaText = generateConversionFormula(inputValue, fromUnit, resultValue, toUnit)
+            val formulaText = generateConversionFormula(fromUnit, toUnit)
             tvConversionFormula.text = formulaText
             tvConversionFormula.visibility = TextView.VISIBLE
             
@@ -122,21 +121,18 @@ class MainActivity : AppCompatActivity() {
         etInputValue.requestFocus()
     }
     
-    private fun generateConversionFormula(inputValue: Double, fromUnit: LengthUnit, result: Double, toUnit: LengthUnit): String {
-        // Format numbers to remove unnecessary decimal places
-        val formattedInput = if (inputValue % 1.0 == 0.0) {
-            inputValue.toInt().toString()
+    private fun generateConversionFormula(fromUnit: LengthUnit, toUnit: LengthUnit): String {
+        // Calculate the conversion factor from 1 unit of fromUnit to toUnit
+        val conversionFactor = fromUnit.conversionFactorToMeters / toUnit.conversionFactorToMeters
+        
+        // Format the conversion factor to remove unnecessary decimal places
+        val formattedFactor = if (conversionFactor % 1.0 == 0.0) {
+            conversionFactor.toInt().toString()
         } else {
-            String.format("%.2f", inputValue).trimEnd('0').trimEnd('.')
+            String.format("%.6f", conversionFactor).trimEnd('0').trimEnd('.')
         }
         
-        val formattedResult = if (result % 1.0 == 0.0) {
-            result.toInt().toString()
-        } else {
-            String.format("%.4f", result).trimEnd('0').trimEnd('.')
-        }
-        
-        return "$formattedInput ${fromUnit.symbol} = $formattedResult ${toUnit.symbol}"
+        return "1 ${fromUnit.symbol} = $formattedFactor ${toUnit.symbol}"
     }
     
     private fun showToast(message: String) {
