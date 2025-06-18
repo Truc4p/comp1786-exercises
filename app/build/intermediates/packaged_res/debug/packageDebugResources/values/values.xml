@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="dark_gray">#FF424242</color>
+    <color name="error">#FFB00020</color>
+    <color name="input_background">#FFFBFBFB</color>
+    <color name="light_gray">#FAFAFA</color>
+    <color name="medium_gray">#FFE8E8E8</color>
+    <color name="on_background">#FF000000</color>
+    <color name="on_error">#FFFFFFFF</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="on_secondary">#FF000000</color>
+    <color name="on_surface">#FF000000</color>
+    <color name="primary">#FF75BA1A</color>
+    <color name="primary_variant">#FF5A8F14</color>
+    <color name="secondary">#FF03DAC6</color>
+    <color name="secondary_variant">#FF018786</color>
+    <color name="surface">#FFFFFFFF</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Length Unit Converter</string>
+    <string name="centimeter">Centimeter (cm)</string>
+    <string name="clear">Clear</string>
+    <string name="convert">Convert</string>
+    <string name="enter_value">Enter value to convert</string>
+    <string name="foot">Foot (ft)</string>
+    <string name="from_unit">From Unit</string>
+    <string name="inch">Inch (in)</string>
+    <string name="invalid_input">Please enter a valid number</string>
+    <string name="kilometer">Kilometer (km)</string>
+    <string name="meter">Meter (m)</string>
+    <string name="mile">Mile (mi)</string>
+    <string name="millimeter">Millimeter (mm)</string>
+    <string name="result">Result</string>
+    <string name="select_unit">Select a unit</string>
+    <string name="to_unit">To Unit</string>
+    <string name="yard">Yard (yd)</string>
+    <style name="Theme.LengthUnitConverter" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+        <item name="android:windowBackground">@color/background</item>
+    </style>
+</resources>

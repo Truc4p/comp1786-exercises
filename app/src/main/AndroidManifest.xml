@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions: Declare permissions your app needs here. -->
+    <!-- Example: Internet permission (very common) -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- Example: Access network state -->
+    <!-- <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" /> -->
+
+    <!-- Example: Permissions for location (choose one or both based on need) -->
+    <!-- <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" /> -->
+    <!-- <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" /> -->
+
+
+    <!-- Application definition -->
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.LengthUnitConverter"
+        tools:targetApi="31">
+        <!-- tools:targetApi should ideally match your compileSdk or targetSdk -->
+        <!-- Update Theme.LengthUnitConverter if your theme has a different name -->
+
+        <!-- Main Launcher Activity -->
+        <!-- This activity is the entry point of your application -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:theme="@style/Theme.LengthUnitConverter">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Other Activities -->
+        <!-- Declare any other activities your app uses -->
+        <!-- Add additional activities here when needed -->
+        
+
+        <!-- Services (if any) -->
+        <!-- <service android:name=".MyService" android:exported="false" /> -->
+
+        <!-- Broadcast Receivers (if any) -->
+        <!-- <receiver android:name=".MyReceiver" android:exported="true"> -->
+        <!--    <intent-filter> -->
+        <!--        <action android:name="android.intent.action.BOOT_COMPLETED" /> -->
+        <!--    </intent-filter> -->
+        <!-- </receiver> -->
+
+        <!-- Content Providers (if any) -->
+        <!-- <provider -->
+        <!--    android:name=".MyContentProvider" -->
+        <!--    android:authorities="com.example.myapp.provider" /> -->
+
+        <!-- For Firebase or other services that require metadata -->
+        <!-- <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_notification" />
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/colorAccent" /> -->
+
+    </application>
+
+</manifest>

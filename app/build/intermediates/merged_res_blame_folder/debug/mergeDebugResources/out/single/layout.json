@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/Users/phamthanhtruc/.gradle/daemon/8.11.1/com.example.lengthunitconverter.app-mergeDebugResources-33:/layout/activity_main.xml",
+        "source": "/Users/phamthanhtruc/.gradle/daemon/8.11.1/com.example.lengthunitconverter.app-main-36:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.lengthunitconverter.app-mergeDebugResources-33:/layout/activity_main.xml",
+        "source": "com.example.lengthunitconverter.app-main-36:/layout/activity_main.xml"
+    }
+]
