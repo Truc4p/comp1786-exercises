@@ -1,8 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:shared_preferences/shared_preferences.dart';
-import 'dart:convert';
 import 'dart:async';
 import 'models/todo.dart';
+import 'services/database_helper.dart';
 
 void main() {
   runApp(const TodoApp());
@@ -71,8 +70,6 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
   SortType _currentSort = SortType.newest;
   final TextEditingController _textController = TextEditingController();
   
-  // Debouncing for save operations
-  Timer? _saveTimer;
   bool _isLoading = true;
   
   // Animation controllers
@@ -95,13 +92,12 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
 
   Future<void> _loadTodos() async {
     try {
-      final prefs = await SharedPreferences.getInstance();
-      final todosJson = prefs.getStringList('todos') ?? [];
+      final dbHelper = DatabaseHelper();
       
-      final todos = todosJson.map((todoString) {
-        final todoMap = json.decode(todoString);
-        return Todo.fromJson(todoMap);
-      }).toList();
+      // Migrate existing SharedPreferences data if any
+      await dbHelper.migrateFromSharedPreferences();
+      
+      final todos = await dbHelper.getAllTodos();
       
       if (mounted) {
         setState(() {
@@ -120,24 +116,9 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
     }
   }
 
-  void _debouncedSave() {
-    _saveTimer?.cancel();
-    _saveTimer = Timer(const Duration(milliseconds: 500), () {
-      _saveTodos();
-    });
-  }
 
-  Future<void> _saveTodos() async {
-    try {
-      final prefs = await SharedPreferences.getInstance();
-      final todosJson = _todos.map((todo) => json.encode(todo.toJson())).toList();
-      await prefs.setStringList('todos', todosJson);
-    } catch (e) {
-      // Handle save error silently
-    }
-  }
 
-  void _addTodo() {
+  void _addTodo() async {
     final text = _textController.text.trim();
     if (text.isEmpty) return;
 
@@ -146,46 +127,71 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
       title: text,
     );
 
-    setState(() {
-      _todos.add(newTodo);
-      _textController.clear();
-      _cachedFilteredTodos = null;
-    });
-    
-    _addButtonController.forward().then((_) {
-      _addButtonController.reverse();
-    });
-    
-    _debouncedSave();
+    try {
+      final dbHelper = DatabaseHelper();
+      await dbHelper.insertTodo(newTodo);
+      
+      setState(() {
+        _todos.add(newTodo);
+        _textController.clear();
+        _cachedFilteredTodos = null;
+      });
+      
+      _addButtonController.forward().then((_) {
+        _addButtonController.reverse();
+      });
+    } catch (e) {
+      // Handle error silently
+    }
   }
 
-  void _toggleTodo(String id) {
+  void _toggleTodo(String id) async {
     final index = _todos.indexWhere((todo) => todo.id == id);
     if (index == -1) return;
 
-    setState(() {
-      _todos[index] = _todos[index].copyWith(
-        isCompleted: !_todos[index].isCompleted,
-      );
-      _cachedFilteredTodos = null;
-    });
-    _debouncedSave();
+    final updatedTodo = _todos[index].copyWith(
+      isCompleted: !_todos[index].isCompleted,
+    );
+
+    try {
+      final dbHelper = DatabaseHelper();
+      await dbHelper.updateTodo(updatedTodo);
+      
+      setState(() {
+        _todos[index] = updatedTodo;
+        _cachedFilteredTodos = null;
+      });
+    } catch (e) {
+      // Handle error silently
+    }
   }
 
-  void _deleteTodo(String id) {
-    setState(() {
-      _todos.removeWhere((todo) => todo.id == id);
-      _cachedFilteredTodos = null;
-    });
-    _debouncedSave();
+  void _deleteTodo(String id) async {
+    try {
+      final dbHelper = DatabaseHelper();
+      await dbHelper.deleteTodo(id);
+      
+      setState(() {
+        _todos.removeWhere((todo) => todo.id == id);
+        _cachedFilteredTodos = null;
+      });
+    } catch (e) {
+      // Handle error silently
+    }
   }
 
-  void _clearCompleted() {
-    setState(() {
-      _todos.removeWhere((todo) => todo.isCompleted);
-      _cachedFilteredTodos = null;
-    });
-    _debouncedSave();
+  void _clearCompleted() async {
+    try {
+      final dbHelper = DatabaseHelper();
+      await dbHelper.deleteCompletedTodos();
+      
+      setState(() {
+        _todos.removeWhere((todo) => todo.isCompleted);
+        _cachedFilteredTodos = null;
+      });
+    } catch (e) {
+      // Handle error silently
+    }
   }
 
   List<Todo> get _filteredAndSortedTodos {
@@ -353,7 +359,7 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
               Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
-                  color: Colors.white.withOpacity(0.2),
+                  color: Colors.white.withValues(alpha: 0.2),
                   borderRadius: BorderRadius.circular(16),
                 ),
                 child: const Icon(
@@ -384,10 +390,10 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
       child: Container(
         padding: const EdgeInsets.all(16),
         decoration: BoxDecoration(
-          color: Colors.white.withOpacity(0.15),
+          color: Colors.white.withValues(alpha: 0.15),
           borderRadius: BorderRadius.circular(16),
           border: Border.all(
-            color: Colors.white.withOpacity(0.2),
+            color: Colors.white.withValues(alpha: 0.2),
           ),
         ),
         child: Column(
@@ -428,7 +434,7 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
                 borderRadius: BorderRadius.circular(16),
                 boxShadow: [
                   BoxShadow(
-                    color: Colors.black.withOpacity(0.05),
+                    color: Colors.black.withValues(alpha: 0.05),
                     blurRadius: 10,
                     offset: const Offset(0, 2),
                   ),
@@ -464,7 +470,7 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
                     borderRadius: BorderRadius.circular(16),
                     boxShadow: [
                       BoxShadow(
-                        color: const Color(0xFF1EA7DB).withOpacity(0.3),
+                        color: const Color(0xFF1EA7DB).withValues(alpha: 0.3),
                         blurRadius: 12,
                         offset: const Offset(0, 4),
                       ),
@@ -586,7 +592,7 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
         boxShadow: isSelected
             ? [
                 BoxShadow(
-                  color: const Color(0xFF1EA7DB).withOpacity(0.3),
+                  color: const Color(0xFF1EA7DB).withValues(alpha: 0.3),
                   blurRadius: 8,
                   offset: const Offset(0, 2),
                 ),
@@ -615,7 +621,6 @@ class _TodoHomePageState extends State<TodoHomePage> with TickerProviderStateMix
   @override
   void dispose() {
     _textController.dispose();
-    _saveTimer?.cancel();
     _addButtonController.dispose();
     _listController.dispose();
     super.dispose();
@@ -713,7 +718,6 @@ class _TodoItem extends StatefulWidget {
 class _TodoItemState extends State<_TodoItem> with SingleTickerProviderStateMixin {
   late AnimationController _controller;
   late Animation<double> _scaleAnimation;
-  late Animation<double> _slideAnimation;
 
   @override
   void initState() {
@@ -724,9 +728,6 @@ class _TodoItemState extends State<_TodoItem> with SingleTickerProviderStateMixi
     );
     _scaleAnimation = Tween<double>(begin: 1.0, end: 0.95).animate(
       CurvedAnimation(parent: _controller, curve: Curves.easeInOut),
-    );
-    _slideAnimation = Tween<double>(begin: 0.0, end: 1.0).animate(
-      CurvedAnimation(parent: _controller, curve: Curves.easeOut),
     );
   }
 
@@ -758,8 +759,8 @@ class _TodoItemState extends State<_TodoItem> with SingleTickerProviderStateMixi
                 boxShadow: [
                   BoxShadow(
                     color: widget.todo.isCompleted
-                        ? Colors.green.withOpacity(0.1)
-                        : Colors.black.withOpacity(0.05),
+                        ? Colors.green.withValues(alpha: 0.1)
+                        : Colors.black.withValues(alpha: 0.05),
                     blurRadius: 8,
                     offset: const Offset(0, 2),
                   ),
@@ -946,7 +947,7 @@ class _TodoBottomBar extends StatelessWidget {
                   borderRadius: BorderRadius.circular(12),
                   boxShadow: [
                     BoxShadow(
-                      color: Colors.red.withOpacity(0.3),
+                      color: Colors.red.withValues(alpha: 0.3),
                       blurRadius: 8,
                       offset: const Offset(0, 2),
                     ),
