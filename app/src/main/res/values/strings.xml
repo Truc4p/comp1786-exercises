@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Todo App</string>
+    <string name="greeting">Good Afternoon!</string>
+    <string name="todo_list_title">Your Todo List</string>
+    <string name="total">Total</string>
+    <string name="active">Active</string>
+    <string name="done">Done</string>
+    <string name="add_task_hint">What needs to be done?</string>
+    <string name="filter">Filter</string>
+    <string name="all">All</string>
+    <string name="newest">Newest</string>
+    <string name="tasks_remaining">tasks remaining</string>
+    <string name="completed">completed</string>
+    <string name="clear_completed">Clear Completed</string>
+</resources>
